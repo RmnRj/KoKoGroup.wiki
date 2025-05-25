@@ -1,1 +1,2 @@
-mitho thiyena nasta xyaaa !!!!
+mitho thyo ni ke bhaneko
+chatani diyena
