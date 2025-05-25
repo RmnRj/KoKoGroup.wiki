@@ -1,1 +1,1 @@
-nice pic , amazing, hnacyyyyyyyyyy, oooooooooooo, damiii,,
+nice pic , amazing, damiii,,
