@@ -1,1 +1,1 @@
-Welcome to the KoKoGroup wiki!
+nice pic , amazing, hnacyyyyyyyyyy, oooooooooooo, damiii,,
